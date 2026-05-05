@@ -1,0 +1,8 @@
+name: nexus-sync
+version: 1.0.0
+description: "Auto-sync safe Hermes note edits in Alex's Nexus vault via git pull, commit, and push."
+author: "Hermes Agent"
+hooks:
+  - pre_tool_call
+  - post_tool_call
+  - transform_tool_result
